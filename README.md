@@ -6,6 +6,7 @@
 
 - **AI 协作研发案例** · 为一个虚构的 Spring Boot 标签接口，我用 AI 澄清需求、编写代码和测试，再分开验证、并行审查，最后汇总交付。案例公开了代码、测试和交付报告，记录显示最终通过 25 项离线 Spring 测试。[看完整协作案例](https://github.com/Lanqiao-Luca/ai-java-workflow/tree/main/examples/native-spring-workflow) · [查看运行结果](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/native-spring-workflow/result.md)
 - **开源贡献** · 我向第三方项目 LangGraph4j 提交修复，解决并行分支完成后最终结果可能丢失的问题，并补上回归测试。[查看已合并的 PR #517](https://github.com/langgraph4j/langgraph4j/pull/517)
+- **开源贡献** · 我向ai-agent-book 项目提交修复，避免多轮对话重复发送当前会话历史，并补充回归测试。[查看已合并的 PR #1209](https://github.com/bojieli/ai-agent-book/pull/1209)
 - **视频作品** · 《雨夜最后一班电车》，约 30 秒的 AI 漫画短片。[下载成片](https://github.com/Lanqiao-Luca/ai-video-marker/raw/refs/heads/main/assets/videos/reference-comic/preview.mp4)
 
 ## 主要项目
