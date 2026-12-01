@@ -25,7 +25,7 @@
 
 ## 主要项目
 
-### Java / Spring Boot 研发 · ai-java-workflow
+### Java / Spring Boot 研发 · [ai-java-workflow](https://github.com/Lanqiao-Luca/ai-java-workflow)
 
 把业务要求写成可检查的验收条件，交付时留下代码、测试和审查记录，方便团队复核与交接。
 
@@ -38,7 +38,7 @@
 
 [看完整案例](https://github.com/Lanqiao-Luca/ai-java-workflow/tree/main/examples/design-to-spring) · [查看运行回执](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/design-to-spring/result.json) · [查看独立复跑记录](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/design-to-spring/independent-result.json)
 
-### 视频创作 · ai-video-marker
+### 视频创作 · [ai-video-marker](https://github.com/Lanqiao-Luca/ai-video-marker)
 
 把分镜、素材、剪辑和导出过程留给后续创作复用。仓库提供已完成的漫画短片和可本地重渲的像素动画示例。
 
