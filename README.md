@@ -9,6 +9,7 @@
 - **开源贡献** · 我向ai-agent-book 项目提交修复，避免多轮对话重复发送当前会话历史，并补充回归测试。[查看已合并的 PR #1209](https://github.com/bojieli/ai-agent-book/pull/1209)
 - **开源贡献** · 我修复了 ai-agent-book 中检索异常被误记为空结果的问题，让 RAG 评测能够识别失败，同时保留交互模式的可读提示。[查看已合并的 PR #1253](https://github.com/bojieli/ai-agent-book/pull/1253)
 - **开源贡献** · 我完善了 Codewhale 的简体中文配置指南，说明 metrics 达到 16 MiB 扫描上限时会返回部分统计并标记截断，也补充了按项目筛选的用法。[查看已合并的 PR #7596](https://github.com/codewhale-hq/Codewhale/pull/7596)
+- **开源贡献** · 我修复了 MoneyPrinterTurbo 本地视频项目中旁白与画面时长不一致的问题，将场景时长对齐到视频帧边界，并补充 FFmpeg 渲染回归测试。[查看已合并的 PR #1863](https://github.com/harry0703/MoneyPrinterTurbo/pull/1863)
 - **视频作品** · 《雨夜最后一班电车》，约 30 秒的 AI 漫画短片。[下载成片](https://github.com/Lanqiao-Luca/ai-video-marker/raw/refs/heads/main/assets/videos/reference-comic/preview.mp4)
 
 ## 主要项目
