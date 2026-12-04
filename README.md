@@ -5,6 +5,7 @@
 ## 代表成果
 
 - **AI 协作研发案例** · 为一个虚构的 Spring Boot 标签接口，我用 AI 澄清需求、编写代码和测试，再分开验证、并行审查，最后汇总交付。案例公开了代码、测试和交付报告，记录显示最终通过 25 项离线 Spring 测试。[看完整协作案例](https://github.com/Lanqiao-Luca/ai-java-workflow/tree/main/examples/native-spring-workflow) · [查看运行结果](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/native-spring-workflow/result.md)
+- **开源贡献** · 我修复了 GitHub Spec Kit 的升级预览，让 `specify self upgrade --dry-run` 完整显示含空格或方括号的安装路径，输出的命令可以直接复制，并为特殊路径补充了回归测试。[查看已合并的 PR #5675](https://github.com/github/spec-kit/pull/5675)
 - **开源贡献** · 我修复了 LightRAG 对 OpenAI Responses 用量的统计。API 未返回 token 总数时，可以根据输入和输出用量估算，已返回的总数会原样保留。[查看已合并的 PR #4842](https://github.com/HKUDS/LightRAG/pull/4842)
 - **开源贡献** · 我补充了 Ultralytics YOLO 的 16 位 TIFF 输入说明，解释图像读取时如何转成 8 位，并说明低有效位深的图像在训练和推理时应使用相同的缩放方式。[查看已合并的 PR #27471](https://github.com/ultralytics/ultralytics/pull/27471)
 - **开源贡献** · 我修复了 Dify CLI 的流式输出，让含多个 `data:` 字段的 SSE 事件在标准输出中对应一行可解析的 JSON，并补充回归测试。[查看已合并的 PR #47482](https://github.com/langgenius/dify/pull/47482) · [合并提交](https://github.com/langgenius/dify/commit/ec3a4826a7faf84df16b2f9a64b8402af0495efc)
