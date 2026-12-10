@@ -25,6 +25,7 @@
 - **开源贡献** · 我修复了 Faiss 范围搜索在输入空查询批次时报错的问题，让它直接返回空结果，并补充回归测试。[查看 PR #6014](https://github.com/facebookresearch/faiss/pull/6014) · [上游合入提交](https://github.com/facebookresearch/faiss/commit/f7f794440b124f0a11e93413b75164d455cb2cfa)
 - **开源贡献** · 我完善了 Codewhale 的简体中文配置指南，说明 metrics 达到 16 MiB 扫描上限时会返回部分统计并标记截断，也补充了按项目筛选的用法。[查看已合并的 PR #7596](https://github.com/codewhale-hq/Codewhale/pull/7596)
 - **开源贡献** · 我修复了 LightRAG 对 OpenAI Responses 用量的统计。API 未返回 token 总数时，可以根据输入和输出用量估算，已返回的总数会原样保留。[查看已合并的 PR #4842](https://github.com/HKUDS/LightRAG/pull/4842)
+- **开源贡献** · 我修复了微软《Data Science for Beginners》示例中的蜂蜜产量饼图，将前五名以外各州的产量合并为一项，让图中占比按所有州的总产量计算。[查看已合并的 PR #845](https://github.com/microsoft/Data-Science-For-Beginners/pull/845)
 - **开源贡献** · 我修复了 JAX 的 `packbits` 在打包轴长度为符号值时的填充问题，让导出的函数可以处理不同的轴长度，并补充回归测试。[查看已合并的 PR #43034](https://github.com/jax-ml/jax/pull/43034) · [合并提交](https://github.com/jax-ml/jax/commit/5820f38724707a9c9d8852445f340a21e463678b)
 - **开源贡献** · 我修复了 TinyTorch 的 `mean` 和 `max` 在使用 NumPy 整数作为归约轴时反向传播报错的问题，并补充梯度回归测试。[查看已合并的 PR #2220](https://github.com/harvard-edge/cs249r_book/pull/2220) · [合并提交](https://github.com/harvard-edge/cs249r_book/commit/03127c89556cf3943df85b6b5e80e6e5939b64ff)
 - **开源贡献** · 我修复了 Opik Optimizer SDK 在控制台编码无法显示启动图案或编码名称无效时导入失败的问题，让启动输出回退到版本信息，并补充回归测试。[查看已合并的 PR #10035](https://github.com/comet-ml/opik/pull/10035)
