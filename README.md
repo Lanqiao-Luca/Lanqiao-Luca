@@ -28,6 +28,7 @@
 - **开源贡献** · 我修复了微软《Data Science for Beginners》示例中的蜂蜜产量饼图，将前五名以外各州的产量合并为一项，让图中占比按所有州的总产量计算。[查看已合并的 PR #845](https://github.com/microsoft/Data-Science-For-Beginners/pull/845)
 - **开源贡献** · 我修复了 JAX 的 `packbits` 在打包轴长度为符号值时的填充问题，让导出的函数可以处理不同的轴长度，并补充回归测试。[查看已合并的 PR #43034](https://github.com/jax-ml/jax/pull/43034) · [合并提交](https://github.com/jax-ml/jax/commit/5820f38724707a9c9d8852445f340a21e463678b)
 - **开源贡献** · 我修复了 TinyTorch 的 `mean` 和 `max` 在使用 NumPy 整数作为归约轴时反向传播报错的问题，并补充梯度回归测试。[查看已合并的 PR #2220](https://github.com/harvard-edge/cs249r_book/pull/2220) · [合并提交](https://github.com/harvard-edge/cs249r_book/commit/03127c89556cf3943df85b6b5e80e6e5939b64ff)
+- **开源贡献** · 我修复了 InvokeAI 的 FLUX.2 调度器记录，使生成图与图像元数据中的调度器一致，恢复生成参数时能读到实际使用的设置，并补充回归测试。[查看已合并的 PR #10429](https://github.com/invoke-ai/InvokeAI/pull/10429)
 - **开源贡献** · 我修复了 Opik Optimizer SDK 在控制台编码无法显示启动图案或编码名称无效时导入失败的问题，让启动输出回退到版本信息，并补充回归测试。[查看已合并的 PR #10035](https://github.com/comet-ml/opik/pull/10035)
 - **开源贡献** · 我向第三方项目 LangGraph4j 提交修复，解决并行分支完成后最终结果可能丢失的问题，并补上回归测试。[查看已合并的 PR #517](https://github.com/langgraph4j/langgraph4j/pull/517)
 - **项目维护** · 我更新了 ai-java-workflow 的 CI，让 Python 3.9 检查继续在 Ubuntu 24.04 上运行。[查看已合并的 PR #2](https://github.com/Lanqiao-Luca/ai-java-workflow/pull/2)
