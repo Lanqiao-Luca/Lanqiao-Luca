@@ -20,6 +20,7 @@
 - **开源贡献** · 我向ai-agent-book 项目提交修复，避免多轮对话重复发送当前会话历史，并补充回归测试。[查看已合并的 PR #1209](https://github.com/bojieli/ai-agent-book/pull/1209)
 - **开源贡献** · 我修复了 YOLOv5 的多视频抽帧，让目录、通配符或文件列表中的每个视频都按相同的 `--vid-stride` 位置取帧。[查看已合并的 PR #13913](https://github.com/ultralytics/yolov5/pull/13913)
 - **开源贡献** · 我修复了 Cherry Studio 设置页的技能搜索框同时显示两个清除按钮的问题，保留清除、Escape 和焦点行为。[查看已合并的 PR #26033](https://github.com/CherryHQ/cherry-studio/pull/26033) · [合并提交](https://github.com/CherryHQ/cherry-studio/commit/2dc66685f4d261fbdb416f2307a17c2f963f38d8)
+- **开源贡献** · 我修复了 Fabric 的 Markdown 代码提取，让 `--extract` 和 `--extract-last` 去除围栏引入的缩进并保留代码内部的相对缩进，避免提取出的 Python 代码报缩进错误。[查看已合并的 PR #2371](https://github.com/danielmiessler/Fabric/pull/2371)
 - **开源贡献** · 我修复了 Prompt Optimizer 中不同的多行提示词变量可能得到相同指纹的问题，避免工作区误用旧的测试对比结果，并保留常规单行变量的指纹兼容性。[查看已合并的 PR #389](https://github.com/linshenkx/prompt-optimizer/pull/389) · [合并提交](https://github.com/linshenkx/prompt-optimizer/commit/7ad6bc8f2ac9704508c6303a225972715cc23901)
 - **开源贡献** · 我为 Chatbox 增加了从历史列表直接导出单条会话记录的功能，导出时无需切换当前会话，并补充回归测试。[查看已合并的 PR #4100](https://github.com/chatboxai/chatbox/pull/4100)
 - **开源贡献** · 我修复了 Faiss 范围搜索在输入空查询批次时报错的问题，让它直接返回空结果，并补充回归测试。[查看 PR #6014](https://github.com/facebookresearch/faiss/pull/6014) · [上游合入提交](https://github.com/facebookresearch/faiss/commit/f7f794440b124f0a11e93413b75164d455cb2cfa)
