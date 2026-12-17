@@ -6,7 +6,9 @@
 
 - **AI 协作研发案例** · 为一个虚构的 Spring Boot 标签接口，我用 AI 澄清需求、编写代码和测试，再分开验证、并行审查，最后汇总交付。案例公开了代码、测试和交付报告，记录显示最终通过 25 项离线 Spring 测试。[看完整协作案例](https://github.com/Lanqiao-Luca/ai-java-workflow/tree/main/examples/native-spring-workflow) · [查看运行结果](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/native-spring-workflow/result.md)
 - **开源贡献** · 我修复了 Dify CLI 的流式输出，让含多个 `data:` 字段的 SSE 事件在标准输出中对应一行可解析的 JSON，并补充回归测试。[查看已合并的 PR #47482](https://github.com/langgenius/dify/pull/47482) · [合并提交](https://github.com/langgenius/dify/commit/ec3a4826a7faf84df16b2f9a64b8402af0495efc)
+- **开源贡献** · 我为 Ollama 的 macOS 内存压力监测补上了换出量的变化，并与维护者一起避免重复计算内存压缩与换出，补充了回归测试。[查看已合并的 PR #19897](https://github.com/ollama/ollama/pull/19897)
 - **开源贡献** · 我修订了 Open WebUI 的简体中文 RAG 重排设置说明，澄清何时可以使用负的相关性阈值，以及 Top K Reranker 如何限制重排后传给模型的文本块数量。[查看已合并的 PR #35572](https://github.com/open-webui/open-webui/pull/35572)
+- **开源贡献** · 我修正了 Langflow 的文档开发指引，让本地预览使用与锁文件一致的 npm 命令，并校正文档目录的大小写。[查看已合并的 PR #16702](https://github.com/langflow-ai/langflow/pull/16702)
 - **开源贡献** · 我修复了 GitHub Spec Kit 的升级预览，让 `specify self upgrade --dry-run` 完整显示含空格或方括号的安装路径，输出的命令可以直接复制，并为特殊路径补充了回归测试。[查看已合并的 PR #5675](https://github.com/github/spec-kit/pull/5675)
 - **开源贡献** · 我修复了 MoneyPrinterTurbo 本地视频项目中旁白与画面时长不一致的问题，将场景时长对齐到视频帧边界，并补充 FFmpeg 渲染回归测试。[查看已合并的 PR #1863](https://github.com/harry0703/MoneyPrinterTurbo/pull/1863)
 - **开源贡献** · 我修复了 Awesome LLM Apps 的本地 Llama 网页 RAG 教程，让同一会话复用索引、更换网址时重建索引，避免检索结果混入重复或旧网页内容。[查看已合并的 PR #1386](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1386) · [合并提交](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b3b6915e897d44f2721144ba325d317938eb8cc0)
