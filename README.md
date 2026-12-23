@@ -33,6 +33,7 @@
 - **开源贡献** · 我修复了 happy-llm 第五章的单束解码，让 `do_sample=False` 时按贪婪策略选择概率最高的 token，并补充参数说明。[查看已合并的 PR #238](https://github.com/datawhalechina/happy-llm/pull/238)
 - **开源贡献** · 我修复了 TinyTorch 的 `mean` 和 `max` 在使用 NumPy 整数作为归约轴时反向传播报错的问题，并补充梯度回归测试。[查看已合并的 PR #2220](https://github.com/harvard-edge/cs249r_book/pull/2220) · [合并提交](https://github.com/harvard-edge/cs249r_book/commit/03127c89556cf3943df85b6b5e80e6e5939b64ff)
 - **开源贡献** · 我修复了 InvokeAI 的 FLUX.2 调度器记录，使生成图与图像元数据中的调度器一致，恢复生成参数时能读到实际使用的设置，并补充回归测试。[查看已合并的 PR #10429](https://github.com/invoke-ai/InvokeAI/pull/10429)
+- **开源贡献** · 我修复了 MaxKB 简单智能体在未配置兜底提示词时无法构建工作流的问题，改用当前问题作为默认提示词，并补充回归测试。[查看已合并的 PR #8480](https://github.com/1Panel-dev/MaxKB/pull/8480)
 - **开源贡献** · 我修复了 Opik Optimizer SDK 在控制台编码无法显示启动图案或编码名称无效时导入失败的问题，让启动输出回退到版本信息，并补充回归测试。[查看已合并的 PR #10035](https://github.com/comet-ml/opik/pull/10035)
 - **开源贡献** · 我修复了 pyvideotrans 二次语音识别的字幕断句，让数字之间的长停顿正常分隔两条字幕，并补充了回归测试。[查看已合并的 PR #1593](https://github.com/jianchang512/pyvideotrans/pull/1593)
 - **开源贡献** · 我向第三方项目 LangGraph4j 提交修复，解决并行分支完成后最终结果可能丢失的问题，并补上回归测试。[查看已合并的 PR #517](https://github.com/langgraph4j/langgraph4j/pull/517)
