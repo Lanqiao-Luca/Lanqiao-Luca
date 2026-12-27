@@ -5,6 +5,7 @@
 ## 代表成果
 
 - **AI 协作研发案例** · 为一个虚构的 Spring Boot 标签接口，我用 AI 澄清需求、编写代码和测试，再分开验证、并行审查，最后汇总交付。案例公开了代码、测试和交付报告，记录显示最终通过 25 项离线 Spring 测试。[看完整协作案例](https://github.com/Lanqiao-Luca/ai-java-workflow/tree/main/examples/native-spring-workflow) · [查看运行结果](https://github.com/Lanqiao-Luca/ai-java-workflow/blob/main/examples/native-spring-workflow/result.md)
+- **开源贡献** · 我修复了 Orca 的 Markdown 编辑器自动保存时合并相邻项目符号列表的问题，保留原有列表边界，并补充回归测试。[查看已合并的 PR #85821](https://github.com/stablyai/orca/pull/85821) · [合并提交](https://github.com/stablyai/orca/commit/2ec5daf93acfad42963fe02a810f1d2c1247b3dc)
 - **开源贡献** · 我修复了 Dify CLI 的流式输出，让含多个 `data:` 字段的 SSE 事件在标准输出中对应一行可解析的 JSON，并补充回归测试。[查看已合并的 PR #47482](https://github.com/langgenius/dify/pull/47482) · [合并提交](https://github.com/langgenius/dify/commit/ec3a4826a7faf84df16b2f9a64b8402af0495efc)
 - **开源贡献** · 我为 Ollama 的 macOS 内存压力监测补上了换出量的变化，并与维护者一起避免重复计算内存压缩与换出，补充了回归测试。[查看已合并的 PR #19897](https://github.com/ollama/ollama/pull/19897)
 - **开源贡献** · 我修订了 Open WebUI 的简体中文 RAG 重排设置说明，澄清何时可以使用负的相关性阈值，以及 Top K Reranker 如何限制重排后传给模型的文本块数量。[查看已合并的 PR #35572](https://github.com/open-webui/open-webui/pull/35572)
