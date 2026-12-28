@@ -14,6 +14,7 @@
 - **开源贡献** · 我修复了 MoneyPrinterTurbo 本地视频项目中旁白与画面时长不一致的问题，将场景时长对齐到视频帧边界，并补充 FFmpeg 渲染回归测试。[查看已合并的 PR #1863](https://github.com/harry0703/MoneyPrinterTurbo/pull/1863)
 - **开源贡献** · 我修复了 Awesome LLM Apps 的本地 Llama 网页 RAG 教程，让同一会话复用索引、更换网址时重建索引，避免检索结果混入重复或旧网页内容。[查看已合并的 PR #1386](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1386) · [合并提交](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b3b6915e897d44f2721144ba325d317938eb8cc0)
 - **开源贡献** · 我补齐了微软《Generative AI for Beginners》第 5 课 Flask 作业与参考解答的安装和启动说明，修复了提交表单时缺少邮箱校验依赖的问题。[查看已合并的 PR #1468](https://github.com/microsoft/generative-ai-for-beginners/pull/1468) · [合并提交](https://github.com/microsoft/generative-ai-for-beginners/commit/5718e4a732b2661efb233d4691130b700e83e493)
+- **开源贡献** · 我修复了《LLMs from Scratch》中带 KV 缓存的流式文本生成意外改变调用方梯度状态的问题，将 `torch.no_grad()` 限定在模型前向计算，并补充回归测试。[查看已合并的 PR #1136](https://github.com/rasbt/LLMs-from-scratch/pull/1136)
 - **开源贡献** · 我更新了微软《AI Agents for Beginners》第 14 课的 Python 示例，使其兼容课程指定的 Agent Framework 1.10，并验证了流式响应、工具调用和会话复用。[查看已合并的 PR #804](https://github.com/microsoft/ai-agents-for-beginners/pull/804) · [合并提交](https://github.com/microsoft/ai-agents-for-beginners/commit/1e7964914fa759095869f5ddea96712e3b75c425)
 - **开源贡献** · 我修复了 Unsloth Studio 在 macOS 上下载模型时误报磁盘空间不足的问题，让下载检查计入模型缓存所在磁盘卷的可回收空间，并补充回归测试。[查看已合并的 PR #20476](https://github.com/unslothai/unsloth/pull/20476)
 - **开源贡献** · 我补充了 Ultralytics YOLO 的 16 位 TIFF 输入说明，解释图像读取时如何转成 8 位，并说明低有效位深的图像在训练和推理时应使用相同的缩放方式。[查看已合并的 PR #27471](https://github.com/ultralytics/ultralytics/pull/27471)
